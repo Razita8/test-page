@@ -1,15 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
 
-/* --- Сброс и общие правила --- */
+/* --- Сброс --- */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* --- Общие правила --- */
 body {
-  max-width: 1200px; /* фиксированная ширина страницы */
-  margin: 0 auto; /* центрируем страницу */
+  max-width: 1200px;
+  margin: 0 auto;
   background: #2b1a14;
   font-family: 'Georgia', serif;
   color: #f5e1c0;
@@ -19,30 +20,27 @@ body {
 /* --- Верхняя панель --- */
 .top-strip {
   width: 100%;
-  max-width: 1200px; /* совпадает с body */
+  max-width: 1200px;
   margin: 0 auto;
   background: linear-gradient(90deg, #3d2417, #5c3a1a);
   color: #ffd27f;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
   font-family: 'Cinzel Decorative', serif;
   font-size: 1.2rem;
   box-shadow: 0 3px 8px rgba(0,0,0,0.5);
-  position: relative;
 }
 
 .top-left {
   display: flex;
   align-items: center;
   gap: 15px;
-  position: relative;
-  z-index: 1;
 }
 
 .top-logo {
-  width: 70px; /* чуть больше, выступает сверху */
+  width: 70px;
   height: auto;
   margin-top: -10px;
 }
@@ -62,22 +60,22 @@ body {
 .top-right {
   display: flex;
   gap: 10px;
-  margin-left: 20px;
 }
 
-.tooltip-btn button {
+.tooltip-btn .btn {
   background: #5c2e00;
   color: #ffd27f;
   border: none;
-  padding: 6px 14px;
+  padding: 6px 20px;
   border-radius: 6px;
   cursor: pointer;
   font-weight: bold;
   font-size: 1rem;
+  text-decoration: none;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.tooltip-btn button:hover {
+.tooltip-btn .btn:hover {
   transform: scale(1.05);
   box-shadow: 0 4px 12px rgba(0,0,0,0.5);
 }
@@ -105,9 +103,9 @@ body {
   transform: translateX(-50%) translateY(0);
 }
 
-/* --- Баннер --- */
+/* --- Баннер главной --- */
 header {
-  background: linear-gradient(rgba(43,26,20,0.6), rgba(43,26,20,0.6)), url('../hero-bg.jpg') center/cover no-repeat;
+  background: linear-gradient(rgba(43,26,20,0.6), rgba(43,26,20,0.6)), url('hero-bg.jpg') center/cover no-repeat;
   height: 50vh;
   display: flex;
   flex-direction: column;
@@ -123,27 +121,27 @@ header h1 {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-shadow: 2px 2px 6px #000;
-  margin: 0;
 }
 
-header button {
-  margin-top: 15px;
-  padding: 10px 20px;
-  background: #5c2e00;
+.btn {
+  display: inline-block;
+  background: #613a1c;
   color: #fff;
   border: none;
+  padding: 10px 20px;
   border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
   cursor: pointer;
-  font-size: 1.1rem;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: 0.3s;
 }
 
-header button:hover {
-  transform: scale(1.05);
-  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+.btn:hover {
+  background: #c27c52;
 }
 
-/* --- Основной контент --- */
+
+/* --- Основной контент главной --- */
 .main-layout {
   display: flex;
   gap: 20px;
@@ -180,7 +178,6 @@ h2 {
   font-family: 'Cinzel Decorative', serif;
   color: #ffd27f;
   text-shadow: 2px 2px 6px #000;
-  margin-top: 0;
 }
 
 .card {
@@ -189,7 +186,6 @@ h2 {
   border-radius: 12px;
   margin-bottom: 12px;
   transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
-  cursor: default;
 }
 
 .card:hover {
@@ -197,6 +193,68 @@ h2 {
   box-shadow: 0 6px 15px rgba(0,0,0,0.5);
   background: rgba(255, 255, 255, 0.1);
 }
+
+/* ----------------- СТРАНИЦА ВХОДА ----------------- */
+
+.page-login {
+  display: flex;
+  flex-direction: column;   /* колонкой: сверху шапка, ниже форма */
+  min-height: 100vh;
+  background: #2b1a14;      /* фон как на главной */
+}
+
+.login-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.login-box {
+  width: 400px;
+  background: #3d2417;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+  color: #f5e1c0;
+}
+
+.login-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* фиксируем поведение кнопки в тултипе */
+.tooltip-btn { position: relative; }
+.btn { display: inline-block; }
 
 /* --- Футер --- */
 footer {

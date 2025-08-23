@@ -1,12 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nutella Land</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The World of Nutella — Login</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
-<body>
-    <h1>The World of Nutella</h1>
-    
+<body class="page-login">
+  <!-- Верхняя панель (всегда наверху) -->
+  <div class="top-strip">
+    <div class="top-left">
+      <img src="twon.jpg" alt="Логотип" class="top-logo">
+      <span class="top-slogan">Сладость и тьма сталкиваются каждый день</span>
+    </div>
+    <div class="top-right">
+      <div class="tooltip-btn">
+        <a href="test.html" class="btn">Главная</a>
+        <span class="tooltiptext">Вернуться на главную страницу</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Центрируем только эту область -->
+  <main class="login-area">
+    <div class="login-box">
+      <form action="">
+        <h1>Вход</h1>
+
+        <div class="input-box">
+          <input type="text" placeholder="Логин" required>
+        </div>
+
+        <div class="input-box">
+          <input type="password" placeholder="Пароль" required>
+        </div>
+
+        <div class="remember-forgot">
+          <label><input type="checkbox"> Запомнить меня</label>
+          <a href="#">Забыли пароль?</a>
+        </div>
+
+        <button type="submit" class="btn">Войти</button>
+
+        <div class="register-link">
+          <p>Нет аккаунта? <a href="#">Зарегистрироваться</a></p>
+        </div>
+      </form>
+    </div>
+  </main>
 </body>
 </html>
